@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="野球">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9eef8"/>
+      <stop offset="1" stop-color="#f6f1e7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <path d="M0 360 C180 320 320 390 480 340 C620 300 720 350 800 330 L800 500 L0 500 Z" fill="#7dae6a"/>
+  <path d="M250 390 L620 250" stroke="#c4554a" stroke-width="16" stroke-linecap="round"/>
+  <path d="M250 390 L620 250" stroke="#f6f1e7" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="330" cy="210" r="78" fill="#fffdf8" stroke="#2b2b2b" stroke-width="8"/>
+  <path d="M278 168 C310 150 348 168 372 210" fill="none" stroke="#c4554a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M288 250 C322 292 360 292 392 250" fill="none" stroke="#c4554a" stroke-width="8" stroke-linecap="round"/>
+</svg>
