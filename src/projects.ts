@@ -104,6 +104,18 @@ export const projects: Project[] = [
     image: './images/thumbs/claude-automation.svg',
     url: './articles/enjoy/ai/',
   },
+  {
+    title: '資格',
+    category: 'Study',
+    image: './images/thumbs/certs.svg',
+    url: './articles/study/certs/',
+  },
+  {
+    title: '野球',
+    category: 'Enjoy',
+    image: './images/thumbs/baseball.svg',
+    url: './articles/enjoy/baseball/',
+  },
 ];
 
 export function shuffleArray<T>(input: readonly T[]): T[] {

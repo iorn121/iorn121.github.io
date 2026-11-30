@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="資格">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f3ea"/>
+      <stop offset="1" stop-color="#e7eef6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <rect x="230" y="70" width="340" height="360" rx="8" fill="#fffdf8" stroke="#2b2b2b" stroke-width="8"/>
+  <path d="M280 150 H520" stroke="#2b2b2b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M280 210 H480" stroke="#c5c0b6" stroke-width="8" stroke-linecap="round"/>
+  <path d="M280 250 H450" stroke="#c5c0b6" stroke-width="8" stroke-linecap="round"/>
+  <path d="M280 290 H470" stroke="#c5c0b6" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="400" cy="360" r="36" fill="none" stroke="#c4554a" stroke-width="8"/>
+  <path d="M386 360 L396 372 L418 348" fill="none" stroke="#c4554a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
